@@ -5,6 +5,7 @@ description = """Slice 1 of a Horizon port of LiquidBounce (nextgen branch, GPL-
 authors = ["CCBlueX", "sparticle"]
 license = "GPL-3.0-or-later"
 api = "0.2"
+capabilities = ["registries"]
 side = "client"
 [native]
 game = "26.4.1"

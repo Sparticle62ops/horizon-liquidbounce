@@ -1,0 +1,12 @@
+id = "liquidbounce"
+name = "LiquidBounce"
+version = "0.1.0"
+description = """Slice 1 of a Horizon port of LiquidBounce (nextgen branch, GPL-3.0, CCBlueX): the module-system core 1:1: ModuleCategory, the Value/settings system, ClientModule and ModuleManager. Game-facing calls (world access, rendering) land in later slices behind the same seams upstream uses."""
+authors = ["CCBlueX", "sparticle"]
+license = "GPL-3.0-or-later"
+api = "0.2"
+side = "client"
+[native]
+game = "26.4.1"
+horizon = "66610a21ef0f07dd79a9c333f58d96a10c3b4186"
+mixins = "4b21053b491513f3991272cca1898e39889de06c"

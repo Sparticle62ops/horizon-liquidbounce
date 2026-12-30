@@ -9,3 +9,8 @@ pub mod module;
 pub mod module_manager;
 pub mod value;
 pub mod combat;
+
+pub struct Mod;
+
+#[mod_api::horizon_mod]
+impl mod_api::Hooks for Mod {}

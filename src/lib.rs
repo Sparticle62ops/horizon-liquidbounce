@@ -10,6 +10,7 @@ pub mod module_manager;
 pub mod value;
 pub mod combat;
 
+#[derive(Default)]
 pub struct Mod;
 
 #[mod_api::horizon_mod]
